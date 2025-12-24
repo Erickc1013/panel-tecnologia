@@ -1,0 +1,100 @@
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #7f3fbf, #42c6d8);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+/* Tarjeta principal */
+.container {
+  width: 360px;
+  padding: 25px;
+  border-radius: 25px;
+  background: rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(15px);
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.3);
+  text-align: center;
+}
+
+/* Imagen */
+.logo {
+  width: 80px;
+  margin-bottom: 10px;
+}
+
+/* Título */
+h1 {
+  color: white;
+  margin-bottom: 20px;
+  font-size: 18px;
+  letter-spacing: 1px;
+}
+
+/* Formulario */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+/* Inputs */
+input {
+  padding: 12px;
+  border-radius: 50px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+}
+
+/* Botón principal */
+.btn-principal {
+  padding: 12px;
+  border-radius: 50px;
+  border: none;
+  background: linear-gradient(135deg, #00f2fe, #4facfe);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.btn-principal:hover {
+  transform: scale(1.05);
+}
+
+/* Lista */
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* Elementos */
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+  border-radius: 50px;
+  background: rgba(255, 255, 255, 0.35);
+  margin-bottom: 10px;
+  color: #333;
+}
+
+/* Favorito */
+li.favorito {
+  background: linear-gradient(135deg, #ffe259, #ffa751);
+  font-weight: bold;
+}
+
+/* Botón estrella */
+.btn-star {
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+}
